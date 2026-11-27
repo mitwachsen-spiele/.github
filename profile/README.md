@@ -1,4 +1,4 @@
-<a href="https://www.mitwachsen-spiele.de/"><img src="https://www.mitwachsen-spiele.de/og.png" alt="Mitwachsen-Spiele: eine schwebende Voxel-Insel im Himmel" width="100%"></a>
+<a href="https://www.mitwachsen-spiele.de/"><img src="banner.jpg" alt="Mitwachsen-Spiele: links die Würfelwelt von Weltenbummler mit Bett und Tieren, rechts der Hafenkai von Kistenschieber mit Frauke und Kisten, in der Mitte ein Holzschild mit Mitwachsen-Spiele und www.mitwachsen-spiele.de" width="100%"></a>
 
 # Mitwachsen-Spiele
 
